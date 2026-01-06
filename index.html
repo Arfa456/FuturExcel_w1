@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Arfa - Front-End Developer Intern passionate about building beautiful, responsive websites.">
+  <title>Welcome to Arfa | Front-End Developer</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+  <!-- Animated Background -->
+  <div class="bg-animation">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">
+        <span class="logo-icon">✦</span>
+        Arfa
+      </h1>
+      <ul class="nav-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <article class="hero-content">
+        <span class="hero-badge">✨ Available for Internship</span>
+        <h2 class="hero-title">
+          Hi, I'm <span class="gradient-text">Arfa</span>
+        </h2>
+        <p class="hero-subtitle">Front-End Developer Intern passionate about crafting <br><span
+            class="highlight">beautiful</span> & <span class="highlight">responsive</span> digital experiences.</p>
+        <div class="hero-buttons">
+          <a href="#contact" class="btn btn-primary">
+            <span>Contact Me</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </a>
+          <a href="#features" class="btn btn-secondary">View Skills</a>
+        </div>
+      </article>
+      <div class="hero-glow"></div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+      <div class="section-header">
+        <span class="section-badge">My Skills</span>
+        <h2 class="section-title">What I Bring to the Table</h2>
+      </div>
+      <div class="features-grid">
+        <article class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+            </svg>
+          </div>
+          <h3>HTML5</h3>
+          <p>Semantic and accessible markup that forms the solid foundation of every project.</p>
+        </article>
+
+        <article class="feature-card featured">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+            </svg>
+          </div>
+          <h3>CSS3</h3>
+          <p>Modern layouts with Flexbox & Grid, stunning animations, and pixel-perfect designs.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="5" y="2" width="14" height="20" rx="2" ry="2" />
+              <path d="M12 18h.01" />
+            </svg>
+          </div>
+          <h3>Responsive</h3>
+          <p>Mobile-first approach ensuring flawless experience across all devices.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="contact-container">
+        <div class="contact-info">
+          <span class="section-badge">Get In Touch</span>
+          <h2 class="section-title">Let's Work Together</h2>
+          <p>Have a project in mind? I'd love to hear about it. Drop me a message and let's create something amazing!
+          </p>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <input type="text" id="name" placeholder=" " required>
+            <label for="name">Your Name</label>
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" placeholder=" " required>
+            <label for="email">Your Email</label>
+          </div>
+          <div class="form-group">
+            <textarea id="message" rows="4" placeholder=" " required></textarea>
+            <label for="message">Your Message</label>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <span>Send Message</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" />
+            </svg>
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <p class="footer-brand">
+        <span class="logo-icon">✦</span>
+        Developed by <span class="gradient-text">Arfa</span>
+      </p>
+      <p class="footer-year">© 2026 All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+
+</html>
